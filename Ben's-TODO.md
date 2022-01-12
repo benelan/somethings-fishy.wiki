@@ -1,0 +1,2 @@
+- [ ] Use `styled-components` for `Landing`
+- [ ] Set up a footer component with our names and link the GH repo
